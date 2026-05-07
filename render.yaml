@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: web-radar-server
+    runtime: node
+    region: singapore
+    plan: free
+    buildCommand: npm install
+    startCommand: node index.js
+    envVars:
+      - key: API_KEY
+        generateValue: true
+      - key: PORT
+        value: 3001
